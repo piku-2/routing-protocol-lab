@@ -1,0 +1,16 @@
+2026-12-03T02:53:39Z
+BGP router identifier 2.2.2.2, local AS number 200 VRF default vrf-id 0
+BGP table version 4
+RIB entries 0, using 0 bytes of memory
+Peers 2, using 46 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.0.12.1       4        100        40        41        4    0    0 00:33:55            0        0 N/A
+10.0.23.2       4        300        42        44        0    0    0 00:00:03       Active        0 N/A
+
+Total number of neighbors 2
+No BGP prefixes displayed, 0 exist
+% Network not in table
+25: eth2@if26: <BROADCAST,MULTICAST> mtu 9500 qdisc noqueue state DOWN mode DEFAULT group default 
+    link/ether aa:c1:ab:43:c0:7e brd ff:ff:ff:ff:ff:ff link-netnsid 2
+    altname clab-o-ebed7f62cb896411
