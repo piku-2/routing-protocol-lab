@@ -1,0 +1,162 @@
+2026-12-03T02:51:25Z
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+2.2.2.2           1 Full/-          18m16s            33.942s 10.0.12.2       eth1:10.0.12.1                       0     0     0
+3.3.3.3           1 Full/-          18m26s            33.942s 10.0.13.2       eth2:10.0.13.1                       0     0     0
+
+
+       OSPF Router with ID (1.1.1.1)
+
+
+                Router Link States (Area 0.0.0.0)
+
+  LS age: 1096
+  Options: 0x2  : *|-|-|-|-|-|E|-
+  LS Flags: 0x3  
+  Flags: 0x0
+  LS Type: router-LSA
+  Link State ID: 1.1.1.1 
+  Advertising Router: 1.1.1.1
+  LS Seq Number: 80000003
+  Checksum: 0xeaad
+  Length: 72
+
+   Number of Links: 4
+
+    Link connected to: another Router (point-to-point)
+     (Link ID) Neighboring Router ID: 2.2.2.2
+     (Link Data) Router Interface address: 10.0.12.1
+      Number of TOS metrics: 0
+       TOS 0 Metric: 10
+
+    Link connected to: Stub Network
+     (Link ID) Net: 10.0.12.0
+     (Link Data) Network Mask: 255.255.255.252
+      Number of TOS metrics: 0
+       TOS 0 Metric: 10
+
+    Link connected to: another Router (point-to-point)
+     (Link ID) Neighboring Router ID: 3.3.3.3
+     (Link Data) Router Interface address: 10.0.13.1
+      Number of TOS metrics: 0
+       TOS 0 Metric: 3
+
+    Link connected to: Stub Network
+     (Link ID) Net: 10.0.13.0
+     (Link Data) Network Mask: 255.255.255.252
+      Number of TOS metrics: 0
+       TOS 0 Metric: 3
+
+
+  LS age: 62
+  Options: 0x2  : *|-|-|-|-|-|E|-
+  LS Flags: 0x6  
+  Flags: 0x0
+  LS Type: router-LSA
+  Link State ID: 2.2.2.2 
+  Advertising Router: 2.2.2.2
+  LS Seq Number: 80000009
+  Checksum: 0xcc8f
+  Length: 84
+
+   Number of Links: 5
+
+    Link connected to: another Router (point-to-point)
+     (Link ID) Neighboring Router ID: 1.1.1.1
+     (Link Data) Router Interface address: 10.0.12.2
+      Number of TOS metrics: 0
+       TOS 0 Metric: 10
+
+    Link connected to: Stub Network
+     (Link ID) Net: 10.0.12.0
+     (Link Data) Network Mask: 255.255.255.252
+      Number of TOS metrics: 0
+       TOS 0 Metric: 10
+
+    Link connected to: Stub Network
+     (Link ID) Net: 10.255.2.2
+     (Link Data) Network Mask: 255.255.255.255
+      Number of TOS metrics: 0
+       TOS 0 Metric: 0
+
+    Link connected to: another Router (point-to-point)
+     (Link ID) Neighboring Router ID: 3.3.3.3
+     (Link Data) Router Interface address: 10.0.23.2
+      Number of TOS metrics: 0
+       TOS 0 Metric: 2
+
+    Link connected to: Stub Network
+     (Link ID) Net: 10.0.23.0
+     (Link Data) Network Mask: 255.255.255.252
+      Number of TOS metrics: 0
+       TOS 0 Metric: 2
+
+
+  LS age: 62
+  Options: 0x2  : *|-|-|-|-|-|E|-
+  LS Flags: 0x6  
+  Flags: 0x0
+  LS Type: router-LSA
+  Link State ID: 3.3.3.3 
+  Advertising Router: 3.3.3.3
+  LS Seq Number: 80000007
+  Checksum: 0x5b2a
+  Length: 72
+
+   Number of Links: 4
+
+    Link connected to: another Router (point-to-point)
+     (Link ID) Neighboring Router ID: 1.1.1.1
+     (Link Data) Router Interface address: 10.0.13.2
+      Number of TOS metrics: 0
+       TOS 0 Metric: 3
+
+    Link connected to: Stub Network
+     (Link ID) Net: 10.0.13.0
+     (Link Data) Network Mask: 255.255.255.252
+      Number of TOS metrics: 0
+       TOS 0 Metric: 3
+
+    Link connected to: another Router (point-to-point)
+     (Link ID) Neighboring Router ID: 2.2.2.2
+     (Link Data) Router Interface address: 10.0.23.1
+      Number of TOS metrics: 0
+       TOS 0 Metric: 2
+
+    Link connected to: Stub Network
+     (Link ID) Net: 10.0.23.0
+     (Link Data) Network Mask: 255.255.255.252
+      Number of TOS metrics: 0
+       TOS 0 Metric: 2
+
+
+============ OSPF network routing table ============
+N    10.0.12.0/30          [10] area: 0.0.0.0
+                           directly attached to eth1
+N    10.0.13.0/30          [3] area: 0.0.0.0
+                           directly attached to eth2
+N    10.0.23.0/30          [5] area: 0.0.0.0
+                           via 10.0.13.2, eth2
+N    10.255.2.2/32         [5] area: 0.0.0.0
+                           via 10.0.13.2, eth2
+
+============ OSPF router routing table =============
+
+============ OSPF external routing table ===========
+
+
+Routing entry for 10.255.2.2/32
+  Known via "ospf", distance 110, metric 5, best
+  Last update 00:01:01 ago
+  Flags: Selected 
+  Status: Installed 
+  * 10.0.13.2, via eth2, weight 1
+
+56: eth2@if55: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 9500 qdisc noqueue state UP mode DEFAULT group default 
+    link/ether aa:c1:ab:f6:31:c6 brd ff:ff:ff:ff:ff:ff link-netnsid 2
+    altname clab-o-ebed7f62cb896411
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+1.1.1.1           1 Full/-          18m16s            33.650s 10.0.12.1       eth1:10.0.12.2                       0     0     0
+3.3.3.3           1 Full/-          1m02s             37.898s 10.0.23.1       eth2:10.0.23.2                       0     0     0
+
