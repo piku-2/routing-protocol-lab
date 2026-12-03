@@ -1,0 +1,6 @@
+# Containerlab generated state
+clab-*/
+**/clab-*/
+
+# OS/editor files
+.DS_Store

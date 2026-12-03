@@ -1,0 +1,10 @@
+BGP router identifier 2.2.2.2, local AS number 200 VRF default vrf-id 0
+BGP table version 3
+RIB entries 1, using 160 bytes of memory
+Peers 2, using 46 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.0.12.1       4        100         8         9        3    0    0 00:02:54            0        1 N/A
+10.0.23.2       4        300        11        13        3    0    0 00:01:04            1        1 N/A
+
+Total number of neighbors 2

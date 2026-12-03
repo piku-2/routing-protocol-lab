@@ -1,0 +1,21 @@
+name: bgp-policy
+
+topology:
+  defaults:
+    kind: frr
+    image: quay.io/frrouting/frr:containerlab-10.7.1
+  kinds:
+    frr:
+      daemons:
+        - bgpd
+  nodes:
+    r1:
+      startup-config: r1.conf
+    r2:
+      startup-config: r2.conf
+    r3:
+      startup-config: r3.conf
+  links:
+    - endpoints: ["r1:eth1", "r2:eth1"]
+    - endpoints: ["r2:eth2", "r3:eth1"]
+    - endpoints: ["r1:eth2", "r3:eth2"]
