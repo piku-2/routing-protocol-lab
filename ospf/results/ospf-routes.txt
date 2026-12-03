@@ -1,0 +1,15 @@
+============ OSPF network routing table ============
+N    10.0.12.0/30          [10] area: 0.0.0.0
+                           directly attached to eth1
+N    10.0.13.0/30          [3] area: 0.0.0.0
+                           directly attached to eth2
+N    10.0.23.0/30          [5] area: 0.0.0.0
+                           via 10.0.13.2, eth2
+N    10.255.2.2/32         [5] area: 0.0.0.0
+                           via 10.0.13.2, eth2
+
+============ OSPF router routing table =============
+
+============ OSPF external routing table ===========
+
+

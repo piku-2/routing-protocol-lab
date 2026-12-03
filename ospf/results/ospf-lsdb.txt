@@ -1,0 +1,126 @@
+
+       OSPF Router with ID (1.1.1.1)
+
+
+                Router Link States (Area 0.0.0.0)
+
+  LS age: 50
+  Options: 0x2  : *|-|-|-|-|-|E|-
+  LS Flags: 0x3  
+  Flags: 0x0
+  LS Type: router-LSA
+  Link State ID: 1.1.1.1 
+  Advertising Router: 1.1.1.1
+  LS Seq Number: 80000003
+  Checksum: 0xeaad
+  Length: 72
+
+   Number of Links: 4
+
+    Link connected to: another Router (point-to-point)
+     (Link ID) Neighboring Router ID: 2.2.2.2
+     (Link Data) Router Interface address: 10.0.12.1
+      Number of TOS metrics: 0
+       TOS 0 Metric: 10
+
+    Link connected to: Stub Network
+     (Link ID) Net: 10.0.12.0
+     (Link Data) Network Mask: 255.255.255.252
+      Number of TOS metrics: 0
+       TOS 0 Metric: 10
+
+    Link connected to: another Router (point-to-point)
+     (Link ID) Neighboring Router ID: 3.3.3.3
+     (Link Data) Router Interface address: 10.0.13.1
+      Number of TOS metrics: 0
+       TOS 0 Metric: 3
+
+    Link connected to: Stub Network
+     (Link ID) Net: 10.0.13.0
+     (Link Data) Network Mask: 255.255.255.252
+      Number of TOS metrics: 0
+       TOS 0 Metric: 3
+
+
+  LS age: 51
+  Options: 0x2  : *|-|-|-|-|-|E|-
+  LS Flags: 0x6  
+  Flags: 0x0
+  LS Type: router-LSA
+  Link State ID: 2.2.2.2 
+  Advertising Router: 2.2.2.2
+  LS Seq Number: 80000005
+  Checksum: 0x6ef1
+  Length: 84
+
+   Number of Links: 5
+
+    Link connected to: another Router (point-to-point)
+     (Link ID) Neighboring Router ID: 1.1.1.1
+     (Link Data) Router Interface address: 10.0.12.2
+      Number of TOS metrics: 0
+       TOS 0 Metric: 10
+
+    Link connected to: Stub Network
+     (Link ID) Net: 10.0.12.0
+     (Link Data) Network Mask: 255.255.255.252
+      Number of TOS metrics: 0
+       TOS 0 Metric: 10
+
+    Link connected to: another Router (point-to-point)
+     (Link ID) Neighboring Router ID: 3.3.3.3
+     (Link Data) Router Interface address: 10.0.23.2
+      Number of TOS metrics: 0
+       TOS 0 Metric: 2
+
+    Link connected to: Stub Network
+     (Link ID) Net: 10.0.23.0
+     (Link Data) Network Mask: 255.255.255.252
+      Number of TOS metrics: 0
+       TOS 0 Metric: 2
+
+    Link connected to: Stub Network
+     (Link ID) Net: 10.255.2.2
+     (Link Data) Network Mask: 255.255.255.255
+      Number of TOS metrics: 0
+       TOS 0 Metric: 0
+
+
+  LS age: 51
+  Options: 0x2  : *|-|-|-|-|-|E|-
+  LS Flags: 0x6  
+  Flags: 0x0
+  LS Type: router-LSA
+  Link State ID: 3.3.3.3 
+  Advertising Router: 3.3.3.3
+  LS Seq Number: 80000003
+  Checksum: 0x6326
+  Length: 72
+
+   Number of Links: 4
+
+    Link connected to: another Router (point-to-point)
+     (Link ID) Neighboring Router ID: 1.1.1.1
+     (Link Data) Router Interface address: 10.0.13.2
+      Number of TOS metrics: 0
+       TOS 0 Metric: 3
+
+    Link connected to: Stub Network
+     (Link ID) Net: 10.0.13.0
+     (Link Data) Network Mask: 255.255.255.252
+      Number of TOS metrics: 0
+       TOS 0 Metric: 3
+
+    Link connected to: another Router (point-to-point)
+     (Link ID) Neighboring Router ID: 2.2.2.2
+     (Link Data) Router Interface address: 10.0.23.1
+      Number of TOS metrics: 0
+       TOS 0 Metric: 2
+
+    Link connected to: Stub Network
+     (Link ID) Net: 10.0.23.0
+     (Link Data) Network Mask: 255.255.255.252
+      Number of TOS metrics: 0
+       TOS 0 Metric: 2
+
+
